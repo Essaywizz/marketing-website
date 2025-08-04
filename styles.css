@@ -1,0 +1,44 @@
+body {
+    scroll-behavior: smooth; /* Easy scrolling */
+}
+
+section {
+    min-height: 50vh; /* Ensures sections are scrollable */
+    animation: fadeIn 1s ease-in-out; /* Simple fade-in animation */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+#hero {
+    background-image: url('https://source.unsplash.com/random/1600x900/?laptop,office,professional,well-lit'); /* Targeted professional setup */
+    background-size: cover;
+    background-position: center;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Subtle shadow for appeal */
+}
+
+.card {
+    transition: transform 0.3s; /* Hover effect */
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-body span.display-4 {
+    color: #007bff; /* Blue for icons—matches Bootstrap primary */
+}
+
+.list-group-item {
+    border: none; /* Cleaner look */
+    font-size: 1.1rem;
+}
+
+img.rounded {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
